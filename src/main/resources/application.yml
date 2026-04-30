@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: travel-auth-service
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:8080/realms/travel
+
+keycloak:
+  server-url: http://localhost:8080
+  realm: travel
+  client-id: travel-api
+  client-secret: your-client-secret
+
+  server:
+    port: 8085
+app:
+  cors:
+    allowed-origins: http://localhost:3000
